@@ -1,0 +1,81 @@
+{
+	"devices": [
+		{
+			"id": 1,
+			"name": "Kitchen Cam",
+			"manufacturer": "CamBrand",
+			"room": "kitchen",
+			"type": "SecurityCamera",
+			"cameraQuality": "FullHD_1080p",
+			"powerType": "MainsPowered",
+			"connectionStatus": "Disconnected"
+		},
+		{
+			"id": 2,
+			"name": "Bedroom Cam",
+			"manufacturer": "CamBrand",
+			"room": "bedroom",
+			"type": "SecurityCamera",
+			"cameraQuality": "UltraHD_4K",
+			"powerType": "BatteryPlusSolar",
+			"connectionStatus": "Disconnected"
+		},
+		{
+			"id": 3,
+			"name": "Living Room Light",
+			"manufacturer": "LightBrand",
+			"room": "living room",
+			"type": "SmartLight",
+			"brightnessLevel": 50,
+			"colorType": "WarmWhite",
+			"connectionStatus": "Disconnected"
+		},
+		{
+			"id": 4,
+			"name": "Bedroom Light",
+			"manufacturer": "LightBrand",
+			"room": "bedroom",
+			"type": "SmartLight",
+			"brightnessLevel": 70,
+			"colorType": "RGB",
+			"connectionStatus": "Disconnected"
+		},
+		{
+			"id": 5,
+			"name": "Kitchen Speaker",
+			"manufacturer": "SpeakerBrand",
+			"room": "kitchen",
+			"type": "SmartSpeaker",
+			"volumeLevel": 30,
+			"connectionStatus": "Disconnected"
+		},
+		{
+			"id": 6,
+			"name": "Living Room Speaker",
+			"manufacturer": "SpeakerBrand",
+			"room": "living room",
+			"type": "SmartSpeaker",
+			"volumeLevel": 70,
+			"connectionStatus": "Disconnected"
+		},
+		{
+			"id": 7,
+			"name": "Living Room Thermostat",
+			"manufacturer": "ThermoBrand",
+			"room": "living room",
+			"type": "Thermostat",
+			"targetTemp": 22,
+			"connectionStatus": "Disconnected"
+		},
+		{
+			"id": 8,
+			"name": "Bedroom Thermostat",
+			"manufacturer": "ThermoBrand",
+			"room": "bedroom",
+			"type": "Thermostat",
+			"targetTemp": 19,
+			"connectionStatus": "Disconnected"
+		}
+
+	]
+}
